@@ -87,3 +87,13 @@ body {
   .form-input-field:focus ~ .form-input-label {
     color: #005fee;
   }
+/* Spread the link inside card across whole card */
+.card {
+  position: relative;
+}
+.card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
